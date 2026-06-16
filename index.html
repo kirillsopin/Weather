@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<header>
+<h1>Weather App</h1>
+
+<input id="cityInput" placeholder="Enter city">
+<button onclick="searchCity()">Search</button>
+</header>
+
+<nav>
+<button onclick="showTab('today')">Today</button>
+<button onclick="showTab('forecast')">5-Day</button>
+</nav>
+
+<section id="today" class="tab active">
+
+<div id="todayWeather"></div>
+
+
+
+</section>
+
+<section id="forecast" class="tab">
+
+<div id="days"></div>
+
+<h3>Selected Day Hourly</h3>
+<div id="dayHourly"></div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
